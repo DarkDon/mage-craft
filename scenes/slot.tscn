@@ -1,0 +1,39 @@
+[gd_scene format=3 uid="uid://bw033spjukaoh"]
+
+[ext_resource type="Script" uid="uid://dea7b5736p1i3" path="res://scripts/slot.gd" id="1_4v6ba"]
+
+[node name="slot" type="Panel" unique_id=786205227]
+custom_minimum_size = Vector2(15, 15)
+script = ExtResource("1_4v6ba")
+
+[node name="icon_holder" type="TextureRect" parent="." unique_id=1625225276]
+custom_minimum_size = Vector2(12, 12)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -6.0
+offset_top = -6.0
+offset_right = 6.0
+offset_bottom = 6.0
+grow_horizontal = 2
+grow_vertical = 2
+expand_mode = 1
+stretch_mode = 4
+
+[node name="amount_label" type="Label" parent="." unique_id=161716430]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -7.0
+offset_top = -9.0
+grow_horizontal = 0
+grow_vertical = 0
+theme_override_font_sizes/font_size = 6
+text = "99"
+horizontal_alignment = 2

@@ -1,0 +1,45 @@
+[gd_scene format=3 uid="uid://cyruawxdhhyql"]
+
+[ext_resource type="Script" uid="uid://dq787d1meypxk" path="res://scripts/apple.gd" id="1_pg1xk"]
+[ext_resource type="Script" uid="uid://bviiw1ab41gsv" path="res://scripts/interactable.gd" id="2_3dmh2"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_cbfvs"]
+radius = 4.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_a0y2b"]
+radius = 7.0
+
+[node name="apple" type="StaticBody2D" unique_id=1624162075]
+collision_layer = 2
+collision_mask = 4
+script = ExtResource("1_pg1xk")
+
+[node name="icon" type="Sprite2D" parent="." unique_id=1839364331]
+offset = Vector2(0, -8)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1910808324]
+position = Vector2(0, -6)
+shape = SubResource("CircleShape2D_cbfvs")
+debug_color = Color(0, 0.5428625, 0.9518269, 0.41960785)
+
+[node name="Interactable" type="Area2D" parent="." unique_id=288120032 node_paths=PackedStringArray("key_label")]
+collision_layer = 16
+collision_mask = 2
+script = ExtResource("2_3dmh2")
+can_interact = true
+key_label = NodePath("../key_label")
+metadata/_custom_type_script = "uid://bviiw1ab41gsv"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Interactable" unique_id=696283507]
+position = Vector2(0, -6)
+shape = SubResource("CircleShape2D_a0y2b")
+debug_color = Color(0.5405713, 0.5664645, 0.09696976, 0.41960785)
+
+[node name="key_label" type="Label" parent="." unique_id=255769187]
+visible = false
+offset_left = -2.0
+offset_top = -25.0
+offset_right = 38.0
+offset_bottom = -2.0
+theme_override_font_sizes/font_size = 8
+text = "E"

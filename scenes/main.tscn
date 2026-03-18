@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://3ajamj2h77ah"]
+
+[ext_resource type="PackedScene" uid="uid://by38wrslqpjkr" path="res://scenes/player.tscn" id="1_0wfyh"]
+[ext_resource type="PackedScene" uid="uid://cyruawxdhhyql" path="res://scenes/apple.tscn" id="2_0wfyh"]
+[ext_resource type="Resource" uid="uid://lnuq5j320tgj" path="res://items/apple.tres" id="3_sugp2"]
+[ext_resource type="PackedScene" uid="uid://dalicwrye1ou2" path="res://scenes/inventory.tscn" id="4_jyhfs"]
+
+[node name="Main" type="Node2D" unique_id=716000829]
+
+[node name="player" parent="." unique_id=384251241 instance=ExtResource("1_0wfyh")]
+position = Vector2(29, 37)
+
+[node name="apple" parent="." unique_id=1624162075 instance=ExtResource("2_0wfyh")]
+position = Vector2(89, 39)
+item_data = ExtResource("3_sugp2")
+
+[node name="apple2" parent="." unique_id=1518220156 instance=ExtResource("2_0wfyh")]
+position = Vector2(168, 48)
+item_data = ExtResource("3_sugp2")
+
+[node name="apple3" parent="." unique_id=296035175 instance=ExtResource("2_0wfyh")]
+position = Vector2(104, 80)
+item_data = ExtResource("3_sugp2")
+
+[node name="apple4" parent="." unique_id=1470823202 instance=ExtResource("2_0wfyh")]
+position = Vector2(184, 88)
+item_data = ExtResource("3_sugp2")
+
+[node name="apple5" parent="." unique_id=1385286068 instance=ExtResource("2_0wfyh")]
+position = Vector2(232, 48)
+item_data = ExtResource("3_sugp2")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1124346881]
+
+[node name="inventory" parent="CanvasLayer" unique_id=1647206250 instance=ExtResource("4_jyhfs")]
