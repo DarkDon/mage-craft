@@ -5,6 +5,7 @@ var max_slots: int = 20
 
 signal item_added
 signal item_removed
+signal test
 
 func _ready() -> void:
 	items.resize(max_slots)
